@@ -1,10 +1,16 @@
+// Helper function to get proxied Google Drive URL
+const getProxiedImageUrl = (fileId) => {
+  const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
+  return `${BACKEND_URL}/api/proxy/gdrive/${fileId}`;
+};
+
 // Portfolio data
 export const portfolioProjects = [
   {
     id: 1,
     title: "Introduction",
     category: "video-edits",
-    thumbnail: "https://drive.google.com/thumbnail?id=1FFY2hqkm7oYyc2b7IJiWSUC2XQS9UdSQ&sz=w400",
+    thumbnail: getProxiedImageUrl("1FFY2hqkm7oYyc2b7IJiWSUC2XQS9UdSQ"),
     videoUrl: "https://drive.google.com/file/d/1-PPwfEZkPTjFxFtcQlZ_wuUqKHAHLB0V/preview",
     description: "Creative introduction video showcasing editing skills"
   },
@@ -12,7 +18,7 @@ export const portfolioProjects = [
     id: 2,
     title: "Podcast Edit",
     category: "video-edits",
-    thumbnail: "https://drive.google.com/thumbnail?id=1umA_9z11osrwdx2tHe82MbTTb0sZkKzN&sz=w400",
+    thumbnail: getProxiedImageUrl("1umA_9z11osrwdx2tHe82MbTTb0sZkKzN"),
     videoUrl: "https://drive.google.com/file/d/1Xa_6jR0BTR8s8vsXLubsE4GNBSEuXf_-/preview",
     description: "Professional podcast editing with engaging visuals"
   },
@@ -20,7 +26,7 @@ export const portfolioProjects = [
     id: 3,
     title: "Goan Food Fest Edit",
     category: "video-edits",
-    thumbnail: "https://drive.google.com/thumbnail?id=1oKjQ76-fy8ncgvlDGL3T_-JYzyhFuuln&sz=w400",
+    thumbnail: getProxiedImageUrl("1oKjQ76-fy8ncgvlDGL3T_-JYzyhFuuln"),
     videoUrl: "https://drive.google.com/file/d/1553uR9zfqaQPwJNbAwvJ5aUMJ0OcVa8T/preview",
     description: "Vibrant food festival coverage with dynamic editing"
   },
@@ -28,7 +34,7 @@ export const portfolioProjects = [
     id: 4,
     title: "Ponds Gel Moisturizer Flyer",
     category: "flyer-ad",
-    thumbnail: "https://drive.google.com/thumbnail?id=14dhy9c6G-usiJo5uzDPpwJxixT9mUiNF&sz=w400",
+    thumbnail: getProxiedImageUrl("14dhy9c6G-usiJo5uzDPpwJxixT9mUiNF"),
     videoUrl: "https://drive.google.com/file/d/1finQ9WSLbSAmsLse-qsQcw4M1OOvtKyu/preview",
     description: "Eye-catching product advertisement design"
   },
@@ -36,7 +42,7 @@ export const portfolioProjects = [
     id: 5,
     title: "Bellavita Perfume Ad",
     category: "flyer-ad",
-    thumbnail: "https://drive.google.com/thumbnail?id=1aLoO3SLNLQwGiBs9xJBLH9ei-5mS7IRL&sz=w400",
+    thumbnail: getProxiedImageUrl("1aLoO3SLNLQwGiBs9xJBLH9ei-5mS7IRL"),
     videoUrl: "https://drive.google.com/file/d/1finQ9WSLbSAmsLse-qsQcw4M1OOvtKyu/preview",
     description: "Elegant perfume advertisement with premium aesthetic"
   },
@@ -44,7 +50,7 @@ export const portfolioProjects = [
     id: 6,
     title: "Planner Design",
     category: "flyer-ad",
-    thumbnail: "https://drive.google.com/thumbnail?id=1PQ_mfFSqXjIeDN-lYoFwWjoaC4nKx8qg&sz=w400",
+    thumbnail: getProxiedImageUrl("1PQ_mfFSqXjIeDN-lYoFwWjoaC4nKx8qg"),
     videoUrl: "https://drive.google.com/file/d/1mervS4hd9ITipxn6OeA6q3H8uRIM6RE1/preview",
     description: "Functional and aesthetic planner design"
   },
@@ -52,7 +58,7 @@ export const portfolioProjects = [
     id: 7,
     title: "AI Image Generation",
     category: "ai-generation",
-    thumbnail: "https://drive.google.com/thumbnail?id=1xlKVhm8aPlYQhjeerBLtKXtPfbKagPCw&sz=w400",
+    thumbnail: getProxiedImageUrl("1xlKVhm8aPlYQhjeerBLtKXtPfbKagPCw"),
     videoUrl: "https://drive.google.com/file/d/1UwhG99OhSUIsPNy-3DvSyNWKr6ZTHP74/preview",
     description: "AI-powered creative image generation showcase"
   },
@@ -60,7 +66,7 @@ export const portfolioProjects = [
     id: 8,
     title: "AI Video Generation and Edit",
     category: "ai-generation",
-    thumbnail: "https://drive.google.com/thumbnail?id=1ZGyvABmpl0JwFt9zWcvjUNsAB5b2bUJS&sz=w400",
+    thumbnail: getProxiedImageUrl("1ZGyvABmpl0JwFt9zWcvjUNsAB5b2bUJS"),
     videoUrl: "https://drive.google.com/file/d/1LCHE_rmAQdM2w1QALf8-ob4rZqzsx-KX/preview",
     description: "Cutting-edge AI video generation and editing"
   }
