@@ -67,6 +67,12 @@ async def get_status_checks():
     
     return status_checks
 
+# Proxy endpoint for Google Drive images
+@api_router.get("/proxy/gdrive/{file_id}")
+async def proxy_google_drive_image(file_id: str):
+    """Proxy endpoint to fetch Google Drive images"""
+    return await fetch_google_drive_image(file_id)
+
 # Include the router in the main app
 app.include_router(api_router)
 
