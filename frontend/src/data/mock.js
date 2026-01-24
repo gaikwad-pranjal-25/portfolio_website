@@ -106,5 +106,5 @@ export const contactInfo = {
     name: 'Pranjal Gaikwad',
     url: 'https://www.linkedin.com/in/pranjal-gaikwad-4994b62aa/'
   },
-  profileImage: getProxiedImageUrl("12Mz03c_ZEZry668RZ4aXglzgcDNoW9Pj")
+  profileImage: "/Images/profile.jpeg"
 };
