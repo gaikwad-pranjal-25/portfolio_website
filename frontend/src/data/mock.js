@@ -19,7 +19,7 @@ export const portfolioProjects = [
     title: "Podcast Edit",
     category: "video-edits",
     thumbnail: "/Thumbnail/Podcast.png",
-    videoUrl: "https://youtube.com/shorts/0n_fHpQZTkU",
+    videoUrl: "https://www.youtube.com/embed/0n_fHpQZTkU",
     description: "Professional podcast editing with engaging visuals"
   },
   {
@@ -67,7 +67,7 @@ export const portfolioProjects = [
     title: "AI Video Generation and Edit",
     category: "ai-generation",
     thumbnail:"/Thumbnail/AIGen thumb.png",
-    videoUrl: "https://youtu.be/dxgZbBJqZOk",
+    videoUrl: "https://www.youtube.com/embed/dxgZbBJqZOk",
     description: "Cutting-edge AI video generation and editing"
   }
 ];
