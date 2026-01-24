@@ -18,7 +18,7 @@ export const portfolioProjects = [
     id: 2,
     title: "Podcast Edit",
     category: "video-edits",
-    thumbnail: getProxiedImageUrl("1umA_9z11osrwdx2tHe82MbTTb0sZkKzN"),
+    thumbnail: "/Thumbnail/Podcast.png",
     videoUrl: "https://drive.google.com/file/d/1Xa_6jR0BTR8s8vsXLubsE4GNBSEuXf_-/preview",
     description: "Professional podcast editing with engaging visuals"
   },
@@ -26,47 +26,47 @@ export const portfolioProjects = [
     id: 3,
     title: "Goan Food Fest Edit",
     category: "video-edits",
-    thumbnail: getProxiedImageUrl("1oKjQ76-fy8ncgvlDGL3T_-JYzyhFuuln"),
-    videoUrl: "https://drive.google.com/file/d/1553uR9zfqaQPwJNbAwvJ5aUMJ0OcVa8T/preview",
+    thumbnail: "/Thumbnail/Goan Food fest.png",
+    videoUrl: "/Videos/Goan food fest.mp4",
     description: "Vibrant food festival coverage with dynamic editing"
   },
   {
     id: 4,
     title: "Ponds Gel Moisturizer Flyer",
     category: "flyer-ad",
-    thumbnail: getProxiedImageUrl("14dhy9c6G-usiJo5uzDPpwJxixT9mUiNF"),
-    videoUrl: "https://drive.google.com/file/d/1finQ9WSLbSAmsLse-qsQcw4M1OOvtKyu/preview",
+    thumbnail: "/Thumbnail/Pondsthumb.png",
+    videoUrl: "/Images/POND’S.png",
     description: "Eye-catching product advertisement design"
   },
   {
     id: 5,
     title: "Bellavita Perfume Ad",
     category: "flyer-ad",
-    thumbnail: getProxiedImageUrl("1aLoO3SLNLQwGiBs9xJBLH9ei-5mS7IRL"),
-    videoUrl: "https://drive.google.com/file/d/1finQ9WSLbSAmsLse-qsQcw4M1OOvtKyu/preview",
+    thumbnail: "/Thumbnail/bellavita.jpg",
+    videoUrl: "/Videos/bellavita.mp4",
     description: "Elegant perfume advertisement with premium aesthetic"
   },
   {
     id: 6,
     title: "Planner Design",
     category: "flyer-ad",
-    thumbnail: getProxiedImageUrl("1PQ_mfFSqXjIeDN-lYoFwWjoaC4nKx8qg"),
-    videoUrl: "https://drive.google.com/file/d/1mervS4hd9ITipxn6OeA6q3H8uRIM6RE1/preview",
+    thumbnail: "/Thumbnail/Plannerthumb.png",
+    videoUrl: "/Images/PLANNER.png",
     description: "Functional and aesthetic planner design"
   },
   {
     id: 7,
     title: "AI Image Generation",
     category: "ai-generation",
-    thumbnail: getProxiedImageUrl("1xlKVhm8aPlYQhjeerBLtKXtPfbKagPCw"),
-    videoUrl: "https://drive.google.com/file/d/1UwhG99OhSUIsPNy-3DvSyNWKr6ZTHP74/preview",
+    thumbnail: "/Thumbnail/AIImgThumb.png",
+    videoUrl: "/Images/2.png",
     description: "AI-powered creative image generation showcase"
   },
   {
     id: 8,
     title: "AI Video Generation and Edit",
     category: "ai-generation",
-    thumbnail: getProxiedImageUrl("1ZGyvABmpl0JwFt9zWcvjUNsAB5b2bUJS"),
+    thumbnail:"/Thumbnail/AIGen thumb.png",
     videoUrl: "https://drive.google.com/file/d/1LCHE_rmAQdM2w1QALf8-ob4rZqzsx-KX/preview",
     description: "Cutting-edge AI video generation and editing"
   }
