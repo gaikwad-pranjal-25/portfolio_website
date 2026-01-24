@@ -101,9 +101,10 @@ const Portfolio = () => {
                       <iframe
                         src={selectedProject.videoUrl}
                         className="w-full h-full rounded-xl"
-                        allow="autoplay; fullscreen; picture-in-picture"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
                         allowFullScreen
                         loading="lazy"
+                        referrerPolicy="strict-origin-when-cross-origin"
                       />
                     )}
               </div>
