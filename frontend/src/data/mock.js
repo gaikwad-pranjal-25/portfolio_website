@@ -10,8 +10,8 @@ export const portfolioProjects = [
     id: 1,
     title: "Introduction",
     category: "video-edits",
-    thumbnail: getProxiedImageUrl("1FFY2hqkm7oYyc2b7IJiWSUC2XQS9UdSQ"),
-    videoUrl: "https://drive.google.com/file/d/1-PPwfEZkPTjFxFtcQlZ_wuUqKHAHLB0V/preview",
+    thumbnail:"/Thumbnail/Intro.png",
+    videoUrl: "/Videos/Intro.mp4",
     description: "Creative introduction video showcasing editing skills"
   },
   {
