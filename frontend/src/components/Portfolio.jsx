@@ -90,16 +90,22 @@ const Portfolio = () => {
                 <X size={20} className="text-black" />
               </button>
               <div className="aspect-video">
-               <iframe
-                    src={`${selectedProject.videoUrl}?autoplay=1`}
-                    className="w-full h-full rounded-xl"
-                    allow="autoplay; fullscreen; encrypted-media"
-                    allowFullScreen
-                    loading="lazy"
-                    referrerPolicy="no-referrer"
-                    sandbox="allow-scripts allow-same-origin allow-presentation"
-                    title={selectedProject.title}
-                  /></iframe>
+               {selectedProject.videoType === "local" ? (
+                      <video
+                        src={selectedProject.videoUrl}
+                        controls
+                        className="w-full h-full rounded-xl"
+                        preload="metadata"
+                      />
+                    ) : (
+                      <iframe
+                        src={selectedProject.videoUrl}
+                        className="w-full h-full rounded-xl"
+                        allow="autoplay; fullscreen; picture-in-picture"
+                        allowFullScreen
+                        loading="lazy"
+                      />
+                    )}
               </div>
               <div className="p-6">
                 <h3 className="text-2xl font-bold text-cyan-400 mb-2">{selectedProject.title}</h3>
