@@ -89,25 +89,35 @@ const Portfolio = () => {
               >
                 <X size={20} className="text-black" />
               </button>
-              <div className="aspect-video">
-               {selectedProject.videoType === "local" ? (
-                      <video
-                        src={selectedProject.videoUrl}
-                        controls
-                        className="w-full h-full rounded-xl"
-                        preload="metadata"
-                      />
-                    ) : (
-                      <iframe
-                        src={selectedProject.videoUrl}
-                        className="w-full h-full rounded-xl"
-                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
-                        allowFullScreen
-                        loading="lazy"
-                        referrerPolicy="strict-origin-when-cross-origin"
-                      />
-                    )}
-              </div>
+              {selectedProject.mediaType === "image" ? (
+                <div className="w-full h-[70vh] flex items-center justify-center overflow-hidden">
+                  <img
+                    src={selectedProject.imageUrl}
+                    alt={selectedProject.title}
+                    className="max-w-full max-h-full object-contain rounded-xl"
+                  />
+                </div>
+              ) : (
+                <div className="aspect-video">
+                  {selectedProject.videoType === "local" ? (
+                    <video
+                      src={selectedProject.videoUrl}
+                      controls
+                      className="w-full h-full rounded-xl"
+                      preload="metadata"
+                    />
+                  ) : (
+                    <iframe
+                      src={selectedProject.videoUrl}
+                      className="w-full h-full rounded-xl"
+                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+                      allowFullScreen
+                      loading="lazy"
+                      referrerPolicy="strict-origin-when-cross-origin"
+                    />
+                  )}
+                </div>
+              )}
               <div className="p-6">
                 <h3 className="text-2xl font-bold text-cyan-400 mb-2">{selectedProject.title}</h3>
                 <p className="text-gray-400">{selectedProject.description}</p>
