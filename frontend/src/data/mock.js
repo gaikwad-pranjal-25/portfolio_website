@@ -39,7 +39,7 @@ export const portfolioProjects = [
     category: "flyer-ad",
     mediaType: "image",
     thumbnail: "/Thumbnail/Pondsthumb.png",
-    videoUrl: "/Images/POND’S.png",
+    videoUrl: "/Images/ponds.png",
     description: "Eye-catching product advertisement design"
   },
   {
@@ -57,7 +57,7 @@ export const portfolioProjects = [
     category: "flyer-ad",
     mediaType: "image",
     thumbnail: "/Thumbnail/Plannerthumb.png",
-    videoUrl: "/Images/PLANNER.png",
+    videoUrl: "/Images/planner.png",
     description: "Functional and aesthetic planner design"
   },
   {
