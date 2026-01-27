@@ -105,6 +105,7 @@ const Portfolio = () => {
                       controls
                       className="w-full h-full rounded-xl"
                       preload="metadata"
+                      playsInline
                     />
                   ) : (
                     <iframe
