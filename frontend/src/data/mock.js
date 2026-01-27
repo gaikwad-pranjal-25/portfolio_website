@@ -34,6 +34,7 @@ export const portfolioProjects = [
     id: 4,
     title: "Ponds Gel Moisturizer Flyer",
     category: "flyer-ad",
+    mediaType: "image",
     thumbnail: "/Thumbnail/Pondsthumb.png",
     videoUrl: "/Images/POND’S.png",
     description: "Eye-catching product advertisement design"
@@ -50,6 +51,7 @@ export const portfolioProjects = [
     id: 6,
     title: "Planner Design",
     category: "flyer-ad",
+    mediaType: "image",
     thumbnail: "/Thumbnail/Plannerthumb.png",
     videoUrl: "/Images/PLANNER.png",
     description: "Functional and aesthetic planner design"
@@ -58,6 +60,7 @@ export const portfolioProjects = [
     id: 7,
     title: "AI Image Generation",
     category: "ai-generation",
+    mediaType: "image",
     thumbnail: "/Thumbnail/AIImgThumb.png",
     videoUrl: "/Images/2.png",
     description: "AI-powered creative image generation showcase"
