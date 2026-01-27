@@ -39,7 +39,7 @@ export const portfolioProjects = [
     category: "flyer-ad",
     mediaType: "image",
     thumbnail: "/Thumbnail/Pondsthumb.png",
-    videoUrl: "/Images/ponds.png",
+    ImageUrl: "/Images/ponds.png",
     description: "Eye-catching product advertisement design"
   },
   {
@@ -57,7 +57,7 @@ export const portfolioProjects = [
     category: "flyer-ad",
     mediaType: "image",
     thumbnail: "/Thumbnail/Plannerthumb.png",
-    videoUrl: "/Images/planner.png",
+    ImageUrl: "/Images/planner.png",
     description: "Functional and aesthetic planner design"
   },
   {
@@ -66,7 +66,7 @@ export const portfolioProjects = [
     category: "ai-generation",
     mediaType: "image",
     thumbnail: "/Thumbnail/AIImgThumb.png",
-    videoUrl: "/Images/2.png",
+    ImageUrl: "/Images/2.png",
     description: "AI-powered creative image generation showcase"
   },
   {
