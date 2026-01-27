@@ -10,6 +10,7 @@ export const portfolioProjects = [
     id: 1,
     title: "Introduction",
     category: "video-edits",
+    mediaType: "video",
     thumbnail:"/Thumbnail/Intro.png",
     videoUrl: "/Videos/Intro.mp4",
     description: "Creative introduction video showcasing editing skills"
@@ -18,6 +19,7 @@ export const portfolioProjects = [
     id: 2,
     title: "Podcast Edit",
     category: "video-edits",
+    mediaType: "video",
     thumbnail: "/Thumbnail/Podcast.png",
     videoUrl: "https://www.youtube.com/embed/0n_fHpQZTkU",
     description: "Professional podcast editing with engaging visuals"
@@ -26,6 +28,7 @@ export const portfolioProjects = [
     id: 3,
     title: "Goan Food Fest Edit",
     category: "video-edits",
+    mediaType: "video",
     thumbnail: "/Thumbnail/Goan Food fest.png",
     videoUrl: "/Videos/Goan food fest.mp4",
     description: "Vibrant food festival coverage with dynamic editing"
@@ -43,6 +46,7 @@ export const portfolioProjects = [
     id: 5,
     title: "Bellavita Perfume Ad",
     category: "flyer-ad",
+    mediaType: "video",
     thumbnail: "/Thumbnail/bellavita.jpg",
     videoUrl: "/Videos/bellavita.mp4",
     description: "Elegant perfume advertisement with premium aesthetic"
@@ -69,6 +73,7 @@ export const portfolioProjects = [
     id: 8,
     title: "AI Video Generation and Edit",
     category: "ai-generation",
+    mediaType: "video",
     thumbnail:"/Thumbnail/AIGen thumb.png",
     videoUrl: "https://www.youtube.com/embed/dxgZbBJqZOk",
     description: "Cutting-edge AI video generation and editing"
