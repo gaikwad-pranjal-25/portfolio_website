@@ -92,7 +92,7 @@ const Portfolio = () => {
               {selectedProject.mediaType === "image" ? (
                 <div className="w-full h-[70vh] flex items-center justify-center overflow-hidden">
                   <img
-                    src={selectedProject.videoUrl}
+                    src={selectedProject.ImageUrl}
                     alt={selectedProject.title}
                     className="max-w-full max-h-full object-contain rounded-xl"
                   />
