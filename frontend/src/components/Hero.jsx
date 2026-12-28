@@ -36,7 +36,7 @@ const Hero = () => {
           Electronics &amp; Telecommunication Engineering Student
         </p>
         <p className="text-base md:text-lg text-cyan-100/80 mb-8 animate-fade-in-delay-2">
-          Embedded Systems · IoT · Machine Learning · Software Development
+          Machine Learning · Software Development · Embedded Systems · IoT 
         </p>
         <div className="flex flex-wrap justify-center gap-4">
           <button
