@@ -1,9 +1,9 @@
 import React from 'react';
-import { ChevronDown } from 'lucide-react';
+import { ArrowDown, ArrowUpRight, FileText } from 'lucide-react';
 
 const Hero = () => {
-  const scrollToPortfolio = () => {
-    const element = document.getElementById('portfolio');
+  const scrollToSection = (sectionId) => {
+    const element = document.getElementById(sectionId);
     if (element) {
       element.scrollIntoView({ behavior: 'smooth' });
     }
@@ -32,20 +32,40 @@ const Hero = () => {
             PRANJAL GAIKWAD
           </span>
         </h1>
-        <p className="text-2xl md:text-4xl text-gray-300 mb-8 animate-fade-in-delay font-light tracking-wide">
-          Creative Editor
+        <p className="text-xl md:text-3xl text-gray-200 mb-3 animate-fade-in-delay font-light tracking-wide">
+          Electronics &amp; Telecommunication Engineering Student
         </p>
-        <button
-          onClick={scrollToPortfolio}
-          className="group px-8 py-3 bg-cyan-500 hover:bg-cyan-400 text-black font-semibold rounded-full transition-all duration-300 hover:scale-105 hover:shadow-lg hover:shadow-cyan-500/50 animate-fade-in-delay-2"
-        >
-          View My Work
-        </button>
+        <p className="text-base md:text-lg text-cyan-100/80 mb-8 animate-fade-in-delay-2">
+          Embedded Systems · IoT · Machine Learning · Software Development
+        </p>
+        <div className="flex flex-wrap justify-center gap-4">
+          <button
+            onClick={() => scrollToSection('projects')}
+            className="group px-7 py-3 bg-cyan-500 hover:bg-cyan-400 text-black font-semibold rounded-full transition-all duration-300 hover:scale-105 hover:shadow-lg hover:shadow-cyan-500/50"
+          >
+            View Technical Projects <ArrowUpRight size={18} className="inline ml-1" />
+          </button>
+          <a
+            href="/resume/Resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="px-7 py-3 border border-white/50 text-white hover:bg-white/10 font-semibold rounded-full transition-colors"
+          >
+            <FileText size={18} className="inline mr-2" />
+            Download Resume
+          </a>
+          <button
+            onClick={() => scrollToSection('creative-work')}
+            className="px-7 py-3 text-white/80 hover:text-cyan-300 font-medium transition-colors"
+          >
+            Video editing work
+          </button>
+        </div>
       </div>
 
       {/* Scroll Indicator */}
       <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
-        <ChevronDown size={32} className="text-cyan-400" />
+        <ArrowDown size={28} className="text-cyan-400" />
       </div>
     </section>
   );

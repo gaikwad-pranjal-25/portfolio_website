@@ -1,6 +1,6 @@
 import React from 'react';
 import { contactInfo } from '../data/mock';
-import { Mail, Phone, MapPin, Linkedin } from 'lucide-react';
+import { Mail, Phone, MapPin, Linkedin, Github } from 'lucide-react';
 
 const Contact = () => {
   return (
@@ -12,7 +12,7 @@ const Contact = () => {
           </span>
         </h2>
 
-        <div className="grid md:grid-cols-2 gap-8">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
           {/* Email */}
           <a
             href={`mailto:${contactInfo.email}`}
@@ -26,6 +26,25 @@ const Contact = () => {
                 <p className="text-gray-400 text-sm mb-1">Email</p>
                 <p className="text-white font-medium group-hover:text-cyan-400 transition-colors">
                   {contactInfo.email}
+                </p>
+              </div>
+            </div>
+          </a>
+
+          <a
+            href={contactInfo.github.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group bg-gray-900 p-6 rounded-xl hover:bg-gray-800 transition-all duration-300 hover:scale-105 border border-gray-800 hover:border-cyan-500/50"
+          >
+            <div className="flex items-center gap-4">
+              <div className="w-12 h-12 bg-cyan-500/10 rounded-full flex items-center justify-center group-hover:bg-cyan-500/20 transition-colors">
+                <Github size={24} className="text-cyan-400" />
+              </div>
+              <div>
+                <p className="text-gray-400 text-sm mb-1">GitHub</p>
+                <p className="text-white font-medium group-hover:text-cyan-400 transition-colors">
+                  {contactInfo.github.name}
                 </p>
               </div>
             </div>

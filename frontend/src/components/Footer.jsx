@@ -11,7 +11,7 @@ const Footer = () => {
             © {currentYear} <span className="text-cyan-400 font-semibold">Pranjal Gaikwad</span>. All rights reserved.
           </p>
           <p className="text-gray-500 text-sm mt-2">
-            Crafted with creativity and passion
+            Engineering ideas into practical solutions
           </p>
         </div>
       </div>

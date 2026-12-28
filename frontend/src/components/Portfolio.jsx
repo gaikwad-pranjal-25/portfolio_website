@@ -13,13 +13,14 @@ const Portfolio = () => {
       : portfolioProjects.filter((project) => project.category === selectedCategory);
 
   return (
-    <section id="portfolio" className="py-20 bg-black">
+    <section id="creative-work" className="py-20 bg-black">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <h2 className="text-4xl md:text-5xl font-bold text-center mb-8">
-          <span className="bg-gradient-to-r from-cyan-400 to-cyan-200 bg-clip-text text-transparent">
-            My Work
-          </span>
+        <h2 className="text-3xl md:text-4xl font-bold text-white mb-4 text-center">
+          Creative Work
         </h2>
+        <p className="text-gray-400 text-center mb-12">
+          Selected video edits, designs, and AI-assisted creative experiments.
+        </p>
 
         {/* Category Filter */}
         <div className="flex flex-wrap justify-center gap-4 mb-12">
@@ -45,6 +46,15 @@ const Portfolio = () => {
               key={project.id}
               className="group relative bg-gray-900 rounded-xl overflow-hidden shadow-lg hover:shadow-2xl hover:shadow-cyan-500/20 transition-all duration-300 cursor-pointer"
               onClick={() => setSelectedProject(project)}
+              onKeyDown={(event) => {
+                if (event.key === 'Enter' || event.key === ' ') {
+                  event.preventDefault();
+                  setSelectedProject(project);
+                }
+              }}
+              role="button"
+              tabIndex={0}
+              aria-label={`View ${project.title}`}
               style={{
                 animation: `fadeInUp 0.6s ease-out ${index * 0.1}s both`
               }}
@@ -85,6 +95,7 @@ const Portfolio = () => {
             <div className="relative">
               <button
                 onClick={() => setSelectedProject(null)}
+                aria-label="Close preview"
                 className="absolute -top-4 -right-4 z-50 w-10 h-10 bg-cyan-500 hover:bg-cyan-400 rounded-full flex items-center justify-center shadow-lg transition-colors"
               >
                 <X size={20} className="text-black" />
@@ -92,14 +103,14 @@ const Portfolio = () => {
               {selectedProject.mediaType === "image" ? (
                 <div className="w-full h-[70vh] flex items-center justify-center overflow-hidden">
                   <img
-                    src={selectedProject.ImageUrl}
+                    src={selectedProject.imageUrl}
                     alt={selectedProject.title}
                     className="max-w-full max-h-full object-contain rounded-xl"
                   />
                 </div>
               ) : (
                 <div className="aspect-video">
-                  {selectedProject.videoType === "local" ? (
+                  {selectedProject.videoUrl.startsWith('/') ? (
                     <video
                       src={selectedProject.videoUrl}
                       controls

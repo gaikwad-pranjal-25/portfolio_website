@@ -1,59 +1,38 @@
 import React from 'react';
-import { skills, tools } from '../data/mock';
-import { Sparkles } from 'lucide-react';
+import { Code2 } from 'lucide-react';
+import { skillGroups } from '../data/mock';
 
-const Skills = () => {
-  return (
-    <section id="skills" className="py-20 bg-gray-900">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <h2 className="text-4xl md:text-5xl font-bold text-center mb-16">
-          <span className="bg-gradient-to-r from-cyan-400 to-cyan-200 bg-clip-text text-transparent">
-            Skills & Tools
-          </span>
-        </h2>
-
-        <div className="grid md:grid-cols-2 gap-12">
-          {/* Skills */}
-          <div>
-            <h3 className="text-2xl font-bold text-white mb-6 flex items-center gap-2">
-              <Sparkles size={24} className="text-cyan-400" />
-              Skills
+const Skills = () => (
+  <section id="skills" className="py-20 bg-gray-900">
+    <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 className="text-3xl md:text-4xl font-bold text-white mb-12 text-center">
+        Technical Skills
+      </h2>
+      <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+        {skillGroups.map((group) => (
+          <article
+            key={group.title}
+            className="bg-black/50 border border-gray-800 rounded-xl p-6 hover:border-cyan-500/60 transition-colors"
+          >
+            <h3 className="flex items-center gap-2 text-lg font-semibold text-cyan-400 mb-4">
+              <Code2 size={19} aria-hidden="true" />
+              {group.title}
             </h3>
-            <div className="space-y-4">
-              {skills.map((skill, index) => (
-                <div
-                  key={index}
-                  className="group bg-gray-800 p-4 rounded-lg hover:bg-gray-700 transition-all duration-300 hover:translate-x-2"
+            <div className="flex flex-wrap gap-2">
+              {group.skills.map((skill) => (
+                <span
+                  key={skill}
+                  className="px-3 py-1.5 rounded-full bg-gray-800 text-sm text-gray-300"
                 >
-                  <p className="text-gray-300 font-medium group-hover:text-cyan-400 transition-colors">
-                    {skill}
-                  </p>
-                </div>
+                  {skill}
+                </span>
               ))}
             </div>
-          </div>
-
-          {/* Tools */}
-          <div>
-            <h3 className="text-2xl font-bold text-white mb-6 flex items-center gap-2">
-              <Sparkles size={24} className="text-coral-500" />
-              Tools
-            </h3>
-            <div className="grid grid-cols-2 gap-4">
-              {tools.map((tool, index) => (
-                <div
-                  key={index}
-                  className="bg-gradient-to-br from-gray-800 to-gray-900 p-6 rounded-lg text-center hover:from-cyan-500/10 hover:to-coral-500/10 transition-all duration-300 hover:scale-105 border border-gray-700 hover:border-cyan-500/50"
-                >
-                  <p className="text-gray-300 font-bold text-lg">{tool}</p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </div>
+          </article>
+        ))}
       </div>
-    </section>
-  );
-};
+    </div>
+  </section>
+);
 
 export default Skills;
