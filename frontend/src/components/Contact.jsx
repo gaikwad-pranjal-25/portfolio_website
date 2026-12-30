@@ -22,9 +22,9 @@ const Contact = () => {
               <div className="w-12 h-12 bg-cyan-500/10 rounded-full flex items-center justify-center group-hover:bg-cyan-500/20 transition-colors">
                 <Mail size={24} className="text-cyan-400" />
               </div>
-              <div>
+              <div className="min-w-0">
                 <p className="text-gray-400 text-sm mb-1">Email</p>
-                <p className="text-white font-medium group-hover:text-cyan-400 transition-colors">
+                <p className="break-all text-white font-medium group-hover:text-cyan-400 transition-colors">
                   {contactInfo.email}
                 </p>
               </div>
