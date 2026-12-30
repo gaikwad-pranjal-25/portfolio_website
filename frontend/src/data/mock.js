@@ -5,6 +5,7 @@ export const experience = [
     company: 'Kirloskar Pneumatic Company Limited (KPCL)',
     location: 'Pune',
     period: 'Oct 2026 – Nov 2026',
+    certificate: '/certificates/KPCL-Internship-Certificate.pdf',
     bullets: [
       'Researched existing task scheduling systems and analyzed their architectures and functionality.',
       'Designed the system architecture, workflows, and user interface for KernExec, a task scheduling and execution system.',
@@ -17,6 +18,7 @@ export const experience = [
     company: 'Central Water and Power Research Station (CWPRS)',
     location: 'Khadakwasla, Government of India',
     period: 'Mar 2026 – Apr 2026',
+    certificate: '/certificates/CWPRS-Internship-Certificate.pdf',
     bullets: [
       'Evaluated multi-band antenna performance across 2G–5G and Wi-Fi networks using precision RF measurement and OSL calibration techniques.',
       'Analyzed VSWR, return loss, and bandwidth to optimize signal characteristics and document technical findings.'
@@ -28,6 +30,7 @@ export const experience = [
     company: 'Retrospect 2025 — SCOE Alumni Meet',
     location: '',
     period: 'Jan 2025 – Feb 2025',
+    certificate: '/certificates/Retrospect-Volunteer-Certificate.pdf',
     bullets: [
       'Supported event operations and helped maintain clean, operational facilities.',
       'Mentored new volunteers and engaged with alumni and staff.'
@@ -39,6 +42,7 @@ export const experience = [
     company: 'AICTE and VOIS',
     location: 'Virtual',
     period: 'Jun 2024 – Jul 2024',
+    certificate: '/certificates/VOIS-Internship-Certificate.jpg',
     bullets: [
       'Developed interactive Power BI dashboards and analyzed real-world datasets to generate business insights.',
       'Collaborated with teams and organized analytical reports to support business intelligence workflows.'
@@ -73,17 +77,20 @@ export const achievements = [
   {
     id: 1,
     title: 'Semi-finalist — PuneAgri',
-    description: 'Reached the second last round of India’s first international agriculture hackathon and presented the project idea to the Deputy Chief Minister.'
+    description: 'Reached the second last round of India’s first international agriculture hackathon and presented the project idea to the Deputy Chief Minister.',
+    certificate: '/certificates/Pune-Agri-Hackathon.jpeg'
   },
   {
     id: 2,
     title: 'Winner — Solution Series Ideathon',
-    description: 'Won the ideathon hosted by Google Developer Groups SCOE & SKN.'
+    description: 'Won the ideathon hosted by Google Developer Groups SCOE & SKN.',
+    certificate: '/certificates/Ideathon-Winners.jpeg'
   },
   {
     id: 3,
     title: '2nd Place — AI-Agon',
-    description: 'Placed second in the AI in Agriculture project competition.'
+    description: 'Placed second in the AI in Agriculture project competition.',
+    certificate: '/certificates/AI-Agon-2nd-Prize.jpeg'
   },
   {
     id: 4,
@@ -93,7 +100,26 @@ export const achievements = [
   {
     id: 5,
     title: 'Project Competition Participant',
-    description: 'Participated in the IETE National Level Project Competition and Impetus and Concepts ’25 at PICT.'
+    description: 'Participated in the IETE National Level Project Competition.',
+    certificate: '/certificates/NLPC-25.jpeg'
+  },
+  {
+    id: 6,
+    title: 'Solution Series Ideathon Participant',
+    description: 'Participated in the Solution Series Ideathon hosted by Google Developer Groups SCOE & SKN.',
+    certificate: '/certificates/Solution-Series-Participation-Certificate.jpeg'
+  },
+  {
+    id: 7,
+    title: 'Green Skills Virtual Internship',
+    description: 'Completed the AICTE and Edunet Foundation Green Skills program.',
+    certificate: '/certificates/Edunet-GreenSkills-Certificate.pdf'
+  },
+  {
+    id: 8,
+    title: 'Impetus and Concepts ’25 — PICT',
+    description: 'Participated in the project competition at PICT.',
+    certificate: '/certificates/Impetus-and-Concepts-PICT.pdf'
   }
 ];
 
